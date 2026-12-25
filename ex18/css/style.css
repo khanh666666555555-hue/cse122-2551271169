@@ -1,0 +1,4 @@
+*{box-sizing:border-box}body{margin:0;padding:24px 16px;background:#faf9f6;color:#1d1d1d;font:16px/1.8 Georgia,"Times New Roman",serif}.bai-viet{max-width:900px;margin:auto}h1{font-size:30px;color:#E65100;line-height:1.2;margin:0 0 16px}h1 span{display:block;font-size:.6em;font-weight:400}
+.cot-bai{display:grid;grid-template-columns:2fr 1fr;gap:24px;align-items:start}.cot-bai p{margin:0 0 16px;text-align:justify}.cot-bai p:first-of-type::first-letter{float:left;font-size:3rem;line-height:.9;margin:5px 7px 0 0;color:#E65100;font-weight:bold}.cot-bai img{width:100%;border-radius:8px}
+.hop-phu{border:2px solid #2E7D32;background:#f4fbf4;border-radius:8px;padding:16px 20px;margin-top:20px}.hop-phu h2{font-style:italic;color:#2E7D32;font-size:18px;margin:0 0 8px}.hop-phu ul{columns:2;column-gap:32px;margin:0;padding-left:20px}.hop-phu li{break-inside:avoid}
+@media(max-width:620px){.cot-bai{grid-template-columns:1fr}.hop-phu ul{columns:1}}

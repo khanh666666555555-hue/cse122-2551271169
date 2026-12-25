@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phòng thí nghiệm hiệu ứng ảnh</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <main class="lab">
+      <svg width="0" height="0" aria-hidden="true" class="svg-filter">
+        <defs><filter id="song" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="0.03 0.09" numOctaves="2" result="noise"/><feDisplacementMap in="SourceGraphic" in2="noise" scale="15" xChannelSelector="R" yChannelSelector="G"/></filter></defs>
+      </svg>
+      <div class="khung-anh">
+        <img id="flower" class="gray" src="images/hoahong.gif" alt="Hoa hồng">
+        <p>Special For You</p>
+      </div>
+      <div class="thanh-nut" aria-label="Chọn hiệu ứng ảnh">
+        <button type="button" data-fx="gray" aria-pressed="true" class="active">Gray</button>
+        <button type="button" data-fx="xray" aria-pressed="false" class="">Xray</button>
+        <button type="button" data-fx="invert" aria-pressed="false" class="">Invert</button>
+        <button type="button" data-fx="flip-h" aria-pressed="false" class="">FlipH</button>
+        <button type="button" data-fx="flip-v" aria-pressed="false" class="">FlipV</button>
+        <button type="button" data-fx="glow" aria-pressed="false" class="">Glow</button>
+        <button type="button" data-fx="shadow" aria-pressed="false" class="">Shadow</button>
+        <button type="button" data-fx="bold-shadow" aria-pressed="false" class="">Bold Shadow</button>
+        <button type="button" data-fx="drop-shadow" aria-pressed="false" class="">DropShadow</button>
+        <button type="button" data-fx="blur" aria-pressed="false" class="">Blur</button>
+        <button type="button" data-fx="wave" aria-pressed="false" class="">Wave</button>
+        <button type="button" data-fx="mask" aria-pressed="false" class="">Mask</button>
+        <button type="button" data-fx="alpha" aria-pressed="false" class="">Alpha</button>
+      </div>
+    </main>
+</body>
+</html>

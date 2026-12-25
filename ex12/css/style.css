@@ -1,0 +1,9 @@
+*{box-sizing:border-box}
+body{min-height:100vh;margin:0;display:grid;place-items:center;padding:20px;background:#f2f4f6 url("../images/nen.gif") repeat;font-family:Georgia,"Times New Roman",serif}
+.khung-bai{width:min(420px,100%);padding:20px;background:rgba(255,255,255,.94);border-radius:10px;box-shadow:0 12px 30px #0002;text-align:center}
+.to-lich{border:1px solid #ccc;border-radius:8px;background:#fff;padding:15px 10px;color:#1565C0}
+.nam{font-size:14px;color:#C62828;font-weight:bold}.thang,.thu{font-size:18px;font-weight:bold}.ngay{font-size:52px;line-height:1.2;color:#C62828;font-weight:bold;margin-top:8px}
+.chao{font-size:17px;font-style:italic;color:#C62828;margin:16px 0}
+#form-lich{border:2px solid #1565C0;border-radius:8px;padding:12px;display:flex;gap:10px;align-items:center;justify-content:center;font:14px Arial,sans-serif}
+label{flex:1;min-width:0;display:grid;gap:3px}input{width:100%;padding:6px 2px;text-align:center;border:1px solid #bfc5cc;border-radius:4px;font:inherit}button{background:#506d7b;color:#fff;border:0;border-radius:5px;padding:9px 12px;cursor:pointer;font:inherit}#error{color:#C62828;font:13px Arial,sans-serif}
+@media(max-width:360px){#form-lich{flex-wrap:wrap}button{width:100%}}
