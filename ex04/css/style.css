@@ -1,0 +1,13 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 24px 16px; font-family: "Times New Roman", serif; background: #fff; }
+.bai-viet { max-width: 820px; margin: 0 auto; }
+h1 { color: #1565C0; font-size: 26px; text-align: center; text-transform: uppercase; margin: 0; }
+h1 span { display: block; font-size: .7em; margin-top: 4px; }
+.anh-banner { display: block; width: 100%; height: auto; max-height: 280px; object-fit: cover;
+    border-radius: 8px; margin: 16px 0; }
+p { font-size: 17px; line-height: 1.7; text-align: justify; margin: 16px 0; }
+p::first-letter { color: #C62828; font-size: 3rem; font-weight: bold;
+    float: left; line-height: .85; padding: .1rem .35rem 0 0; }
+.thanh-phu { background: #1565C0; color: #fff; text-align: right; padding: 6px 12px; margin: 16px 0; }
+strong { font-weight: 700; }
+
