@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 32px 16px; background: #e9eef2; font: 15px/1.6 Arial, sans-serif; color: #222; }
+.khung-km { max-width: 860px; margin: 0 auto; background: #fff; box-shadow: 0 12px 30px rgba(0,0,0,.15); }
+header { padding: 14px; text-align: center; background: #C8102E; color: #fff; }
+h1 { font-size: 23px; line-height: 1.3; margin: 0; }
+.dai-phu { padding: 7px; text-align: center; background: #FBE3E8; color: #C8102E; font-weight: 700; }
+.than-bai { display: grid; grid-template-columns: 1fr 1px 1fr; gap: 22px; padding: 22px; }
+.than-bai::before { content: ""; grid-column: 2; grid-row: 1; background: #e0e0e0; }
+.left { grid-column: 1; grid-row: 1; }
+.right { grid-column: 3; grid-row: 1; }
+.anh-sp { width: 180px; max-width: 46%; float: right; margin: 0 0 10px 16px; }
+h2 { font-size: 16px; line-height: 1.4; color: #C8102E; margin: 0 0 7px; }
+ul { padding-left: 18px; margin: 0 0 18px; }
+@media (max-width: 660px) { .than-bai { grid-template-columns: 1fr; } .than-bai::before { grid-column: 1; grid-row: 2; height: 1px; } .right { grid-column: 1; grid-row: 3; } }
