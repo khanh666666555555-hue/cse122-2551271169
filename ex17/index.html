@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng ký tài khoản</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <form class="the-dk" id="formDangKy" novalidate>
+        <h1>Đăng ký tài khoản</h1>
+        <p class="mo-ta">Vui lòng điền đầy đủ thông tin bên dưới</p>
+        <div class="nhom">
+            <label for="hoTen">Họ và tên</label>
+            <input id="hoTen" type="text" placeholder="Nhập họ và tên" autocomplete="name" aria-describedby="tbHoTen" required>
+            <div class="tb" id="tbHoTen" aria-live="polite"></div>
+        </div>
+        <div class="nhom">
+            <label for="email">Email</label>
+            <input id="email" type="email" placeholder="example@gmail.com" autocomplete="email" aria-describedby="tbEmail" required>
+            <div class="tb" id="tbEmail" aria-live="polite"></div>
+        </div>
+        <div class="nhom">
+            <label for="matKhau">Mật khẩu</label>
+            <input id="matKhau" type="password" placeholder="Nhập ít nhất 6 ký tự" autocomplete="new-password" aria-describedby="tbMatKhau" required>
+            <div class="tb" id="tbMatKhau" aria-live="polite"></div>
+        </div>
+        <div class="nhom">
+            <label for="xacNhan">Xác nhận mật khẩu</label>
+            <input id="xacNhan" type="password" placeholder="Nhập lại mật khẩu" autocomplete="new-password" aria-describedby="tbXacNhan" required>
+            <div class="tb" id="tbXacNhan" aria-live="polite"></div>
+        </div>
+        <button type="submit">Đăng ký</button>
+        <div id="ketQua" role="status"></div>
+    </form>
+    <script src="js/script.js"></script>
+</body>
+</html>
