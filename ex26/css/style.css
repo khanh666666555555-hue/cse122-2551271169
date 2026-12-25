@@ -4,3 +4,6 @@
 @media(min-width:768px){.row>[class~="md:col-4"]{grid-column:span 4}.row>[class~="md:col-6"]{grid-column:span 6}}
 @media(min-width:1024px){.row>[class~="lg:col-4"]{grid-column:span 4}}
  .club-card{max-width:720px}.club-card .card-header{padding:10px 16px;font-size:20px}.club-card .card-body{padding:24px}.form-field{display:flex;flex-direction:column;gap:8px}.form-control{width:100%;border:1px solid #c4cad0;border-radius:8px;padding:7px 12px;background:#fff;color:#171a1d;box-shadow:inset 0 1px 2px #0001}.form-control:focus{outline:2px solid #0089f555;outline-offset:1px}.form-control:user-invalid{border-color:#e92446}.form-label{display:block;margin-bottom:4px}.choice{display:flex;flex-direction:row;align-items:center;gap:8px}.choice input{width:19px;height:19px;flex-shrink:0;margin:0;accent-color:#0089f5}.alert.theme-success{padding:12px 16px;border-radius:8px;background:#ddf7e9;color:#18663d;border:1px solid #9bdbb9}.form-group .gap-7{row-gap:8px}
+
+/* Khử chiều rộng phần trăm của cột Bootstrap khi dùng CSS Grid. */
+.row > * { width: 100%; max-width: none; min-width: 0; }
